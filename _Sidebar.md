@@ -42,7 +42,6 @@
 </li>
 </ul>
 </li>
-<li><a href="https://github.com/putianyi889/Minesweeper-makes-me-happy/wiki/雷友各平台账号汇总">雷友各平台账号汇总</a></li>
 </ul>
 </li>
 <li>历史<ul>
